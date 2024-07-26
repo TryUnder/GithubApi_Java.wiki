@@ -1,9 +1,9 @@
 # Endpoints
 
 ## Get User Repositories
-    URL: http://localhost:8080/api/github/users/{user}/repositories <br />
-    METHOD: GET <br />
-    Description: Fetches the specified repositories of a given GitHub username. <br />
+    URL: http://localhost:8080/api/github/users/{user}/repositories 
+    METHOD: GET 
+    Description: Fetches the specified repositories of a given GitHub username. 
     Path parameters:
         - username GitHub username whose repositories are to be fetched.
     Response:
